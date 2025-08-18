@@ -1,0 +1,32 @@
+.uk-button {
+    width: 30%;
+}
+
+
+/* responsive */
+@media all and (max-width:842px) {
+
+    .navbar {
+        width: 100%;
+    }
+
+    .uk-button {
+        width: 100%;
+    }
+
+    .shoes {
+        width: 100%;
+    }
+
+    .shoes-div {
+        width: 100%;
+    }
+
+    .bags {
+        width: 100%;
+    }
+
+    .bags-div {
+        width: 100%;
+    }
+}
